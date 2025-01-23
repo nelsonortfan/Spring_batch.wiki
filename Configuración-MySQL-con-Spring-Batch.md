@@ -45,4 +45,24 @@
 
 ![16 batch step execution seq](https://github.com/user-attachments/assets/49a91656-474e-4f24-b763-c28bc9681dff)
 
-El código para esta parte esta en el Tag V3.0
+Después de ejecutar el job por una segunda vez, estos son los resultados en la base de datos:
+
+![17](https://github.com/user-attachments/assets/ff591e25-c133-4f9f-985d-bbd0491edbf6)
+
+![18](https://github.com/user-attachments/assets/f739a72a-2a68-46ce-b09c-67be5ca5b6a5)
+
+![19](https://github.com/user-attachments/assets/f327fa1a-1df9-4b2c-8762-813fec46b3a6)
+
+![20](https://github.com/user-attachments/assets/fef47526-dd23-40e3-832b-b83650c5ecff)
+
+![21](https://github.com/user-attachments/assets/53547287-cbee-4d80-8060-45ffe74cae1a)
+
+![22](https://github.com/user-attachments/assets/cfb72c1b-5d66-4767-b811-7365261dd8dc)
+
+![23](https://github.com/user-attachments/assets/54de9029-cab1-48ea-ac99-5a6bb6c290e8)
+
+![24](https://github.com/user-attachments/assets/d07d0a0c-5d53-4717-b6fa-c275d7934ec5)
+
+![25](https://github.com/user-attachments/assets/422ca31b-3cf6-4207-b2fc-b8dce9f76fed)
+
+El código para esta parte esta en el Tag **V3.0**
