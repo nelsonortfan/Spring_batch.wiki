@@ -25,3 +25,24 @@
 
 ![7 actualizacion de la BD con job ejecutado ok](https://github.com/user-attachments/assets/f598e527-ecc8-43ec-ad7a-c4cd7b7547f9)
 
+8. Estas son las tablas iniciales:
+
+![8 job execution](https://github.com/user-attachments/assets/cb18da27-b258-4ac5-ae6c-1aa3e7237a46)
+
+![9 job execution context](https://github.com/user-attachments/assets/38bd6abf-fbf9-469d-9a4e-0662c7014de0)
+
+![10 job execution params](https://github.com/user-attachments/assets/67bf7edf-7844-49b7-a556-a37250586fdf)
+
+![11 job execution seq](https://github.com/user-attachments/assets/83761df5-d53d-4e81-98aa-dd4e7367d650)
+
+![12 job instance](https://github.com/user-attachments/assets/aa5921b0-d0b9-4540-8a73-b9fbdef260f0)
+
+![13 job seq](https://github.com/user-attachments/assets/8e9a489e-a270-41c5-924d-7359882962a0)
+
+![14 batch step execution](https://github.com/user-attachments/assets/96e80aaf-8e3a-4e2a-9a0f-5b406f148c98)
+
+![15 batch step execution](https://github.com/user-attachments/assets/a1d90ccc-597d-45b7-9752-a0dc40189a37)
+
+![16 batch step execution seq](https://github.com/user-attachments/assets/49a91656-474e-4f24-b763-c28bc9681dff)
+
+El código para esta parte esta en el Tag V3.0
