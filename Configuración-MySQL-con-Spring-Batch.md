@@ -15,3 +15,13 @@
 4. En el archivo de application.properties, modificamos las propiedades para conectarnos a la base de datos:
 ![4 propiedades BD MySQL](https://github.com/user-attachments/assets/ef7193f8-fa05-4cfe-9279-f22460ea4e9c)
 
+5. En la clase config agregamos los siguientes valores de variables:
+![Clase config bean db valores](https://github.com/user-attachments/assets/1248bec4-f0c0-4da5-9c14-16a8080f53cd)
+
+6. Creamos un Bean para hacer la conexión a la base de datos:
+![6 clase config conexion bd](https://github.com/user-attachments/assets/3519fc5e-b22a-4c29-8ba1-6d5ff20157cb)
+
+7. Ejecutamos la aplicación y vemos que en la base de datos se crean las tablas:
+
+![7 actualizacion de la BD con job ejecutado ok](https://github.com/user-attachments/assets/f598e527-ecc8-43ec-ad7a-c4cd7b7547f9)
+
